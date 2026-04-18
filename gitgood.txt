@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 anything
+=======
+something something
+>>>>>>> feature-login
